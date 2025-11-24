@@ -1,0 +1,57 @@
+{
+    "Melanocytic nevi": {
+        "precision": 0.42857142857142855,
+        "recall": 0.55,
+        "f1-score": 0.48175182481751827,
+        "support": 60.0
+    },
+    "Melanoma": {
+        "precision": 0.4854368932038835,
+        "recall": 0.5154639175257731,
+        "f1-score": 0.5,
+        "support": 97.0
+    },
+    "Benign keratosis-like lesions": {
+        "precision": 0.46153846153846156,
+        "recall": 0.5625,
+        "f1-score": 0.5070422535211268,
+        "support": 224.0
+    },
+    "Basal cell carcinoma": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 27.0
+    },
+    "Actinic keratoses": {
+        "precision": 0.8497587870434183,
+        "recall": 0.9340909090909091,
+        "f1-score": 0.8899314326957777,
+        "support": 1320.0
+    },
+    "Vascular lesions": {
+        "precision": 0.6951219512195121,
+        "recall": 0.23170731707317074,
+        "f1-score": 0.3475609756097561,
+        "support": 246.0
+    },
+    "Dermatofibroma": {
+        "precision": 0.9411764705882353,
+        "recall": 0.5517241379310345,
+        "f1-score": 0.6956521739130435,
+        "support": 29.0
+    },
+    "accuracy": 0.7563654518222666,
+    "macro avg": {
+        "precision": 0.55165771316642,
+        "recall": 0.4779266116601268,
+        "f1-score": 0.48884838007960324,
+        "support": 2003.0
+    },
+    "weighted avg": {
+        "precision": 0.7469605573060653,
+        "recall": 0.7563654518222666,
+        "f1-score": 0.7345811175634989,
+        "support": 2003.0
+    }
+}

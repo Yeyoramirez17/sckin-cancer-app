@@ -1,0 +1,10 @@
+# FILES
+x_test_saved.npy
+x_train_mean.npy
+x_train_std.npy
+y_test_saved.npy
+
+confusion_matrix.npy
+confusion_matrix_normalized.npy
+
+.env

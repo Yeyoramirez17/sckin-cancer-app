@@ -1,0 +1,11 @@
+streamlit
+tensorflow
+numpy
+pandas
+scikit-learn
+plotly
+seaborn
+Pillow
+python-dotenv
+google-generativeai
+matplotlib

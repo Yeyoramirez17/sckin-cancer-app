@@ -1,0 +1,402 @@
+[
+    {
+        "index": 4,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.4309813976287842,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 10,
+        "true_class": 4,
+        "predicted_class": 5,
+        "confidence": 0.38692355155944824,
+        "true_class_name": "Actinic keratoses",
+        "predicted_class_name": "Vascular lesions"
+    },
+    {
+        "index": 14,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.563152015209198,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 19,
+        "true_class": 5,
+        "predicted_class": 0,
+        "confidence": 0.292216420173645,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Melanocytic nevi"
+    },
+    {
+        "index": 24,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.3713516891002655,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 26,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.756051778793335,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 27,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.4636695384979248,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 28,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.4606361389160156,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 29,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.5096994042396545,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 34,
+        "true_class": 0,
+        "predicted_class": 1,
+        "confidence": 0.31440049409866333,
+        "true_class_name": "Melanocytic nevi",
+        "predicted_class_name": "Melanoma"
+    },
+    {
+        "index": 36,
+        "true_class": 2,
+        "predicted_class": 0,
+        "confidence": 0.4248296916484833,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Melanocytic nevi"
+    },
+    {
+        "index": 37,
+        "true_class": 4,
+        "predicted_class": 2,
+        "confidence": 0.4311148226261139,
+        "true_class_name": "Actinic keratoses",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 46,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.30844274163246155,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 47,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.3851562440395355,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 53,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.6627430319786072,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 58,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.8373037576675415,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 59,
+        "true_class": 1,
+        "predicted_class": 0,
+        "confidence": 0.4566832482814789,
+        "true_class_name": "Melanoma",
+        "predicted_class_name": "Melanocytic nevi"
+    },
+    {
+        "index": 73,
+        "true_class": 1,
+        "predicted_class": 4,
+        "confidence": 0.6144551634788513,
+        "true_class_name": "Melanoma",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 80,
+        "true_class": 1,
+        "predicted_class": 4,
+        "confidence": 0.5836963057518005,
+        "true_class_name": "Melanoma",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 82,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.4946882128715515,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 97,
+        "true_class": 4,
+        "predicted_class": 1,
+        "confidence": 0.6424756050109863,
+        "true_class_name": "Actinic keratoses",
+        "predicted_class_name": "Melanoma"
+    },
+    {
+        "index": 98,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.8298837542533875,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 105,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.4495016634464264,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 106,
+        "true_class": 5,
+        "predicted_class": 0,
+        "confidence": 0.35238584876060486,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Melanocytic nevi"
+    },
+    {
+        "index": 107,
+        "true_class": 3,
+        "predicted_class": 1,
+        "confidence": 0.27567970752716064,
+        "true_class_name": "Basal cell carcinoma",
+        "predicted_class_name": "Melanoma"
+    },
+    {
+        "index": 109,
+        "true_class": 3,
+        "predicted_class": 4,
+        "confidence": 0.7152834534645081,
+        "true_class_name": "Basal cell carcinoma",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 110,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.8181267976760864,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 111,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.6788362264633179,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 114,
+        "true_class": 4,
+        "predicted_class": 2,
+        "confidence": 0.5109701156616211,
+        "true_class_name": "Actinic keratoses",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 116,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.7328749895095825,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 117,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.8339009284973145,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 123,
+        "true_class": 1,
+        "predicted_class": 0,
+        "confidence": 0.4698735177516937,
+        "true_class_name": "Melanoma",
+        "predicted_class_name": "Melanocytic nevi"
+    },
+    {
+        "index": 125,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.7495244741439819,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 128,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.3244766294956207,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 129,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.6119065284729004,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 137,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.8108962178230286,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 149,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.8342421650886536,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 151,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.38538628816604614,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 158,
+        "true_class": 2,
+        "predicted_class": 4,
+        "confidence": 0.6509857177734375,
+        "true_class_name": "Benign keratosis-like lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 173,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.8629481196403503,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 176,
+        "true_class": 5,
+        "predicted_class": 1,
+        "confidence": 0.23334632813930511,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Melanoma"
+    },
+    {
+        "index": 185,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.4946872293949127,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 188,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.6100521087646484,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 202,
+        "true_class": 0,
+        "predicted_class": 2,
+        "confidence": 0.45297783613204956,
+        "true_class_name": "Melanocytic nevi",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 209,
+        "true_class": 4,
+        "predicted_class": 5,
+        "confidence": 0.6715265512466431,
+        "true_class_name": "Actinic keratoses",
+        "predicted_class_name": "Vascular lesions"
+    },
+    {
+        "index": 210,
+        "true_class": 5,
+        "predicted_class": 4,
+        "confidence": 0.780590295791626,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 211,
+        "true_class": 5,
+        "predicted_class": 2,
+        "confidence": 0.38968968391418457,
+        "true_class_name": "Vascular lesions",
+        "predicted_class_name": "Benign keratosis-like lesions"
+    },
+    {
+        "index": 212,
+        "true_class": 6,
+        "predicted_class": 4,
+        "confidence": 0.8281622529029846,
+        "true_class_name": "Dermatofibroma",
+        "predicted_class_name": "Actinic keratoses"
+    },
+    {
+        "index": 215,
+        "true_class": 4,
+        "predicted_class": 0,
+        "confidence": 0.4819393754005432,
+        "true_class_name": "Actinic keratoses",
+        "predicted_class_name": "Melanocytic nevi"
+    },
+    {
+        "index": 217,
+        "true_class": 4,
+        "predicted_class": 5,
+        "confidence": 0.5268551111221313,
+        "true_class_name": "Actinic keratoses",
+        "predicted_class_name": "Vascular lesions"
+    }
+]

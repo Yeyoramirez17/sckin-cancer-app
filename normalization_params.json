@@ -1,0 +1,7 @@
+{
+    "train_mean": 159.88411714650246,
+    "train_std": 46.45448942251337,
+    "img_height": 75,
+    "img_width": 100,
+    "img_channels": 3
+}
